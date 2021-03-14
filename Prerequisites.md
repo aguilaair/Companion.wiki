@@ -19,4 +19,5 @@ Warning: Pub installs executables into --------------, which is not on your path
 ```
 If you do, please add the directory indicated into your PATH.
 
+### Visual Studio Code
 Lastly, in order to have the full Companion experience I recommend you [install Visual Studio Code](https://code.visualstudio.com/Download).
