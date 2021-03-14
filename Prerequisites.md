@@ -21,3 +21,5 @@ If you do, please add the directory indicated into your PATH.
 
 ### Visual Studio Code
 Lastly, in order to have the full Companion experience I recommend you [install Visual Studio Code](https://code.visualstudio.com/Download).
+
+![Done!](https://raw.githubusercontent.com/aguilaair/Companion/main/assets/Banner%20Wiki%20Done.svg)
