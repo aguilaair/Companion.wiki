@@ -14,7 +14,7 @@ Then, navigate to `Digital Signatures`. You will see only one signature called `
 After completing those steps you should now be able to install Companion using the MSIX package.
 
 ### Using the portable version
-If you don't wish to install an untrusted certificate you can also simply save `Comapnion.exe` and all of the other files wherever you want and then create a desktop shortcut. Please not that the auto-update feature will not work!
+If you don't wish to install an untrusted certificate you can also simply save `Comapnion.exe` and all of the other files wherever you want and then create a desktop shortcut. Please note that the auto-update feature will not work!
 
 # MacOS
 Coming soon!
