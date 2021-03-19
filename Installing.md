@@ -4,7 +4,7 @@ Installing Companion is super simple and should only take a few minutes! To star
 # Windows
 Extract the files inside `\build\windows\Runner\release`. In this folder you can see a file named `Companion.msix`, you should run this if you wish to install Companion on you PC, please check Installing with MSIX for instructions. Alternatively, you can just run `Companion.exe` to use Companion without having to install anything.
 
-### Installing with MSIX
+### Installing with MSIX (Recommended)
 Unfortunately, it isn't as easy as opening the file and installing it as we do not have a signed certificate (yet).
 
 To install Companion, first right-click and click on `Properties`.
