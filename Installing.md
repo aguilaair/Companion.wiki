@@ -17,7 +17,19 @@ After completing those steps you should now be able to install Companion using t
 If you don't wish to install an untrusted certificate you can also simply save `Comapnion.exe` and all of the other files wherever you want and then create a desktop shortcut. Please note that the auto-update feature will not work!
 
 # MacOS
-Coming soon!
+Extract the files inside `\build\macos\Build\Products\Release`. In this folder you can see two files named `Companion.dmg`, you should run this if you wish to install Companion on you Mac, please check Installing with DMG for instructions. Alternatively, you can just run `Companion` to use Companion without having to install anything.
+
+### Installing with DMG (Recommended)
+To install Companion in your Mac simply open `Companion.dmg` and drag the Companion app to the `Applications` folder next to it. If you are updating the app you'll need to click `Replace`.
+
+After doing this you should be able to see `Companion` in your Laucnhapd. However, if you try to open it you might get a message saying that `"Companion" can't be opened because Apple cannot check it for malicious software.` In order to fix this open `System Preferences` and click on `Security and Privacy`, where you'll see a message saying `"Companion" was blocked from use because it is not from an identified developer`, in order to complete the installation you will need to click `Open Anyway` and then `Open` in the popup.
+
+Done! You should now be able to use companion normally!
+
+### Using the portable version
+To use the portable version of Companion in your Mac simply locate `Companion` and drag the it wherever you want to store the app.
+
+After doing this you should be able to open `Companion`. However, if you try to open it you might get a message saying that `"Companion" can't be opened because Apple cannot check it for malicious software.` In order to fix this open `System Preferences` and click on `Security and Privacy`, where you'll see a message saying `"Companion" was blocked from use because it is not from an identified developer`, in order to complete the installation you will need to click `Open Anyway` and then `Open` in the popup.
 
 # Linux
 Coming soon!
